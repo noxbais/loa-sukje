@@ -1,0 +1,4 @@
+{
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.0/LoaSukje.exe\", \"notes\": \"첫 시범판\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"5e6dbf16934a40cd32148a12a7033130557ddccec748406b79b92395bf089f4b\", \"size\": 116265297, \"version\": \"0.1.0\"}",
+ "sig": "k0AvIrXVyT/kp9h2lpykDmcWir+3/QAuxsnGslykSh/oDzNE0GvDFulsIvDJr4cW87lVuUfvRmPv21CU1WqzDA=="
+}
