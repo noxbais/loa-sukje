@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.1/MokoSukje.exe\", \"notes\": \"이름이 '모코 숙제장'으로 바뀌고 모코 아이콘이 생겼어요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"491ba408f2663811fa148e9f8b41e2f63ff983be1c8abe3050d87f398117fae0\", \"size\": 116620609, \"version\": \"0.1.1\"}",
- "sig": "zi5RJ0NG8l+mzfwW8nKsvZIGcbwqt9oSVUViK2UF8XsdwXhxB4+OaGScXmlAz6MlP6CSfvsn3QQ5Czfc7RjOCA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.2/MokoSukje.exe\", \"notes\": \"업데이트한 뒤 저절로 다시 켜지지 않던 문제를 고쳤어요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"571f9da7dff3d25073bda3146674ccaaa61889c5acf92ac69d500884390819c7\", \"size\": 116620214, \"version\": \"0.1.2\"}",
+ "sig": "/pXCs12MGvmaEY8qFpD13DapLD50b6cS0Ct9B34vWmB4Rx9rhxPJ03WnMl3nUGESq7y8GJLOtLNE7IHUjpXhBQ=="
 }
