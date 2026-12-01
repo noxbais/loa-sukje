@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.5/MokoSukje.exe\", \"notes\": \"로스트아크 공식 홈페이지의 보유 캐릭터 목록에 있는 캐릭터만 등록해요. 잘못 읽은 캐릭터는 저절로 지워져요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"dabeb03c3e04e22700ff01c195ebec881afddd46e18eb837af4e1a76afa9d88e\", \"size\": 116633041, \"version\": \"0.1.5\"}",
- "sig": "viPZwrMVJAtfS/TxWCfF8XHHYWN30oBtdaAtrVLQ6/dLqOIdPHsg2vXpAc+cyqCvq6AKbo9z5xrrISa9D4luAw=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.6/MokoSukje.exe\", \"notes\": \"할의 모래시계 정복과 낙원(천상) 남은 횟수를 저절로 적어요. 바탕화면·시작 메뉴 바로가기가 생겨요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"77b677cb32b2c6bbc9bee08e7fba08c92aeb492976d089b5caa1ba771fbf48ca\", \"size\": 116637336, \"version\": \"0.1.6\"}",
+ "sig": "58T6+wyxPtCHxtMd64eLUF5d15vVwEYBve7DYgd0bz9txYW/GzALr7cBRiAFATsj0lcpmFLZ0VKvqA8CEOrzBQ=="
 }
