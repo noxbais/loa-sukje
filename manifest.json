@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.4/MokoSukje.exe\", \"notes\": \"이름이 긴 캐릭터를 전체 콘텐츠 현황에서 못 알아보던 문제를 고쳤어요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"76eddcbe8a7bd2e2f6a1519f7b2526b77ccec90e75e4b66b5c068e02fadc6847\", \"size\": 116625658, \"version\": \"0.1.4\"}",
- "sig": "XsJ6ayj5m//THqaK/QjEe5IZpchqcvfokQrFaSUrEJ/lKyi8mxNt/eiidKpX8HNsGGhl2i6upG0sC/weYfnZAg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.5/MokoSukje.exe\", \"notes\": \"로스트아크 공식 홈페이지의 보유 캐릭터 목록에 있는 캐릭터만 등록해요. 잘못 읽은 캐릭터는 저절로 지워져요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"dabeb03c3e04e22700ff01c195ebec881afddd46e18eb837af4e1a76afa9d88e\", \"size\": 116633041, \"version\": \"0.1.5\"}",
+ "sig": "viPZwrMVJAtfS/TxWCfF8XHHYWN30oBtdaAtrVLQ6/dLqOIdPHsg2vXpAc+cyqCvq6AKbo9z5xrrISa9D4luAw=="
 }
