@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.6/MokoSukje.exe\", \"notes\": \"할의 모래시계 정복과 낙원(천상) 남은 횟수를 저절로 적어요. 바탕화면·시작 메뉴 바로가기가 생겨요.\", \"rules_sha256\": \"928023bbb6362b25c449cd3f97b42032c38cb39b0272235da10a562910511fe2\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 1, \"sha256\": \"77b677cb32b2c6bbc9bee08e7fba08c92aeb492976d089b5caa1ba771fbf48ca\", \"size\": 116637336, \"version\": \"0.1.6\"}",
- "sig": "58T6+wyxPtCHxtMd64eLUF5d15vVwEYBve7DYgd0bz9txYW/GzALr7cBRiAFATsj0lcpmFLZ0VKvqA8CEOrzBQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.7/MokoSukje.exe\", \"notes\": \"21:9 화면을 지원하고, 레이드 고르기(골드 레이드 3개 정하기)·받은 골드·골드 캐릭터 표시가 생겼어요. 콘텐츠 길잡이를 열어도 숙제가 맞춰지고, 카던·성당·세르카도 더 잘 알아봐요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"0572c2f53287d127ea98dbe51f913b96575123ad6f72ca30e4570a1bc66a07c2\", \"size\": 116649286, \"version\": \"0.1.7\"}",
+ "sig": "G+vcCNMnMOhvMpuu1cGymcbfpsISNoyPU/Fw56a4EPpUNBfwKHYAzCWU9AUYqkBoVLCU4U009vMCbKkHGHeJAA=="
 }

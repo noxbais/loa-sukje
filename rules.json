@@ -1,58 +1,322 @@
 {
-  "version": 1,
-  "updated": "2026-12-01",
-  "note": "레이드·숙제 목록. 패치 때 이 파일만 고쳐서 올리면 프로그램이 저절로 받아 간다.",
-  "reset": {"daily_hour": 6, "weekly_weekday": 2, "weekly_hour": 6},
-  "raids": [
-    {"id": "kz_final", "name": "종막: 카제로스", "short": "종막", "group": "카제로스 레이드", "gates": 2,
-     "aliases": ["종막: 카제로스", "종막 카제로스", "종막: 최후의 날", "최후의 날"]},
-    {"id": "kz_act4", "name": "4막: 아르모체", "short": "4막", "group": "카제로스 레이드", "gates": 2,
-     "aliases": ["4막: 아르모체", "4막 아르모체", "4막: 파멸의 성채", "파멸의 성채"]},
-    {"id": "kz_act3", "name": "3막: 모르둠", "short": "3막", "group": "카제로스 레이드", "gates": 3,
-     "aliases": ["3막: 모르둠", "3막 모르둠", "3막: 칠흑, 폭풍의 밤", "칠흑, 폭풍의 밤", "징벌의 섬광"]},
-    {"id": "kz_act2", "name": "2막: 아브렐슈드", "short": "2막", "group": "카제로스 레이드", "gates": 2,
-     "aliases": ["2막: 아브렐슈드", "2막 아브렐슈드", "2막: 부유하는 악몽의 진혼곡", "부유하는 악몽의 진혼곡"]},
-    {"id": "kz_act1", "name": "1막: 에기르", "short": "1막", "group": "카제로스 레이드", "gates": 2,
-     "aliases": ["1막: 에기르", "1막 에기르", "1막: 대지를 부수는 업화의 궤적", "대지를 부수는 업화의 궤적"]},
-    {"id": "kz_prologue", "name": "서막: 에키드나", "short": "서막", "group": "카제로스 레이드", "gates": 2,
-     "aliases": ["서막: 에키드나", "서막 에키드나", "서막: 붉어진 백야의 나선", "붉어진 백야의 나선"]},
-    {"id": "sh_belgardin", "name": "벨가르딘", "short": "벨가르딘", "group": "그림자 레이드", "gates": 2,
-     "aliases": ["죽음의 계율자, 벨가르딘", "벨가르딘", "페투스 안 크라그마"]},
-    {"id": "sh_serka", "name": "세르카", "short": "세르카", "group": "그림자 레이드", "gates": null,
-     "aliases": ["고통의 마녀, 세르카", "세르카", "코르부스 툴 라크"]},
-    {"id": "ab_cathedral", "name": "지평의 성당", "short": "성당", "group": "어비스 던전", "gates": null,
-     "aliases": ["지평의 성당"]},
-    {"id": "ab_garden", "name": "짓밟힌 정원", "short": "정원", "group": "어비스 던전", "gates": null,
-     "aliases": ["짓밟힌 정원"]},
-    {"id": "ab_cradle", "name": "영원한 빛의 요람", "short": "요람", "group": "어비스 던전", "gates": null,
-     "aliases": ["영원한 빛의 요람"]},
-    {"id": "ep_behemoth", "name": "베히모스", "short": "베히모스", "group": "에픽 레이드", "gates": 2,
-     "aliases": ["폭풍의 지휘관, 베히모스", "베히모스"]},
-    {"id": "lg_kamen", "name": "카멘", "short": "카멘", "group": "군단장 레이드", "gates": null,
-     "aliases": ["어둠군단장 카멘", "카멘"]},
-    {"id": "lg_illiakan", "name": "일리아칸", "short": "일리아칸", "group": "군단장 레이드", "gates": 3,
-     "aliases": ["질병군단장 일리아칸", "일리아칸"]},
-    {"id": "lg_abrel", "name": "아브렐슈드(군단장)", "short": "아브렐", "group": "군단장 레이드", "gates": null,
-     "aliases": ["몽환군단장 아브렐슈드"]},
-    {"id": "lg_kouku", "name": "쿠크세이튼", "short": "쿠크", "group": "군단장 레이드", "gates": 3,
-     "aliases": ["광기군단장 쿠크세이튼", "쿠크세이튼"]},
-    {"id": "lg_biackiss", "name": "비아키스", "short": "비아키스", "group": "군단장 레이드", "gates": 3,
-     "aliases": ["욕망군단장 비아키스", "비아키스"]},
-    {"id": "lg_valtan", "name": "발탄", "short": "발탄", "group": "군단장 레이드", "gates": 2,
-     "aliases": ["마수군단장 발탄", "발탄"]},
-    {"id": "aby_argos", "name": "아르고스", "short": "아르고스", "group": "어비스 레이드", "gates": null,
-     "aliases": ["아르고스"]}
+ "version": 2,
+ "updated": "2026-12-02",
+ "note": "레이드·숙제 목록. 패치 때 이 파일만 고쳐서 올리면 프로그램이 저절로 받아 간다.",
+ "reset": {
+  "daily_hour": 6,
+  "weekly_weekday": 2,
+  "weekly_hour": 6
+ },
+ "raids": [
+  {
+   "id": "kz_final",
+   "name": "종막: 카제로스",
+   "short": "종막",
+   "group": "카제로스 레이드",
+   "gates": 2,
+   "aliases": [
+    "종막: 카제로스",
+    "종막 카제로스",
+    "종막: 최후의 날",
+    "최후의 날"
+   ]
+  },
+  {
+   "id": "kz_act4",
+   "name": "4막: 아르모체",
+   "short": "4막",
+   "group": "카제로스 레이드",
+   "gates": 2,
+   "aliases": [
+    "4막: 아르모체",
+    "4막 아르모체",
+    "4막: 파멸의 성채",
+    "파멸의 성채"
+   ]
+  },
+  {
+   "id": "kz_act3",
+   "name": "3막: 모르둠",
+   "short": "3막",
+   "group": "카제로스 레이드",
+   "gates": 3,
+   "aliases": [
+    "3막: 모르둠",
+    "3막 모르둠",
+    "3막: 칠흑, 폭풍의 밤",
+    "칠흑, 폭풍의 밤",
+    "징벌의 섬광"
+   ]
+  },
+  {
+   "id": "kz_act2",
+   "name": "2막: 아브렐슈드",
+   "short": "2막",
+   "group": "카제로스 레이드",
+   "gates": 2,
+   "aliases": [
+    "2막: 아브렐슈드",
+    "2막 아브렐슈드",
+    "2막: 부유하는 악몽의 진혼곡",
+    "부유하는 악몽의 진혼곡"
+   ]
+  },
+  {
+   "id": "kz_act1",
+   "name": "1막: 에기르",
+   "short": "1막",
+   "group": "카제로스 레이드",
+   "gates": 2,
+   "aliases": [
+    "1막: 에기르",
+    "1막 에기르",
+    "1막: 대지를 부수는 업화의 궤적",
+    "대지를 부수는 업화의 궤적"
+   ]
+  },
+  {
+   "id": "kz_prologue",
+   "name": "서막: 에키드나",
+   "short": "서막",
+   "group": "카제로스 레이드",
+   "gates": 2,
+   "aliases": [
+    "서막: 에키드나",
+    "서막 에키드나",
+    "서막: 붉어진 백야의 나선",
+    "붉어진 백야의 나선"
+   ]
+  },
+  {
+   "id": "sh_belgardin",
+   "name": "벨가르딘",
+   "short": "벨가르딘",
+   "group": "그림자 레이드",
+   "gates": 2,
+   "aliases": [
+    "죽음의 계율자, 벨가르딘",
+    "벨가르딘",
+    "페투스 안 크라그마"
+   ]
+  },
+  {
+   "id": "sh_serka",
+   "name": "세르카",
+   "short": "세르카",
+   "group": "그림자 레이드",
+   "gates": 2,
+   "aliases": [
+    "고통의 마녀, 세르카",
+    "세르카",
+    "코르부스 툴 라크"
+   ]
+  },
+  {
+   "id": "ab_cathedral",
+   "name": "지평의 성당",
+   "short": "성당",
+   "group": "어비스 던전",
+   "gates": null,
+   "aliases": [
+    "지평의 성당",
+    "구원의 종탑",
+    "지평의 성당 - 구원의 종탑",
+    "광신의 인도자, 아르세노스",
+    "아르세노스"
+   ]
+  },
+  {
+   "id": "ab_garden",
+   "name": "짓밟힌 정원",
+   "short": "정원",
+   "group": "어비스 던전",
+   "gates": null,
+   "aliases": [
+    "짓밟힌 정원"
+   ]
+  },
+  {
+   "id": "ab_cradle",
+   "name": "영원한 빛의 요람",
+   "short": "요람",
+   "group": "어비스 던전",
+   "gates": null,
+   "aliases": [
+    "영원한 빛의 요람"
+   ]
+  },
+  {
+   "id": "ep_behemoth",
+   "name": "베히모스",
+   "short": "베히모스",
+   "group": "에픽 레이드",
+   "gates": 2,
+   "aliases": [
+    "폭풍의 지휘관, 베히모스",
+    "베히모스"
+   ]
+  },
+  {
+   "id": "lg_kamen",
+   "name": "카멘",
+   "short": "카멘",
+   "group": "군단장 레이드",
+   "gates": null,
+   "aliases": [
+    "어둠군단장 카멘",
+    "카멘"
+   ]
+  },
+  {
+   "id": "lg_illiakan",
+   "name": "일리아칸",
+   "short": "일리아칸",
+   "group": "군단장 레이드",
+   "gates": 3,
+   "aliases": [
+    "질병군단장 일리아칸",
+    "일리아칸"
+   ]
+  },
+  {
+   "id": "lg_abrel",
+   "name": "아브렐슈드(군단장)",
+   "short": "아브렐",
+   "group": "군단장 레이드",
+   "gates": null,
+   "aliases": [
+    "몽환군단장 아브렐슈드"
+   ]
+  },
+  {
+   "id": "lg_kouku",
+   "name": "쿠크세이튼",
+   "short": "쿠크",
+   "group": "군단장 레이드",
+   "gates": 3,
+   "aliases": [
+    "광기군단장 쿠크세이튼",
+    "쿠크세이튼"
+   ]
+  },
+  {
+   "id": "lg_biackiss",
+   "name": "비아키스",
+   "short": "비아키스",
+   "group": "군단장 레이드",
+   "gates": 3,
+   "aliases": [
+    "욕망군단장 비아키스",
+    "비아키스"
+   ]
+  },
+  {
+   "id": "lg_valtan",
+   "name": "발탄",
+   "short": "발탄",
+   "group": "군단장 레이드",
+   "gates": 2,
+   "aliases": [
+    "마수군단장 발탄",
+    "발탄"
+   ]
+  },
+  {
+   "id": "aby_argos",
+   "name": "아르고스",
+   "short": "아르고스",
+   "group": "어비스 레이드",
+   "gates": null,
+   "aliases": [
+    "아르고스"
+   ]
+  }
+ ],
+ "difficulties": [
+  "노말",
+  "하드",
+  "나이트메어",
+  "싱글",
+  "헬",
+  "1단계",
+  "2단계",
+  "3단계"
+ ],
+ "daily": [
+  {
+   "id": "chaos",
+   "name": "카오스 던전",
+   "short": "카던",
+   "labels": [
+    "혼돈의 균열",
+    "카오스 던전",
+    "쿠르잔 전선"
+   ]
+  },
+  {
+   "id": "guardian",
+   "name": "가디언 토벌",
+   "short": "가토",
+   "labels": [
+    "가디언 토벌"
+   ]
+  }
+ ],
+ "weekly": [
+  {
+   "id": "paradise",
+   "name": "낙원(천상)",
+   "short": "낙원",
+   "labels": [
+    "낙원 (천상)",
+    "낙원(천상)",
+    "낙원"
+   ]
+  },
+  {
+   "id": "hourglass",
+   "name": "할의 모래시계",
+   "short": "모래시계",
+   "labels": [
+    "할의 모래시계"
+   ]
+  },
+  {
+   "id": "proof",
+   "name": "낙원 증명",
+   "short": "증명",
+   "labels": []
+  }
+ ],
+ "gold_label": [
+  "엔드 컨텐츠 골드 획득",
+  "엔드 콘텐츠 골드 획득"
+ ],
+ "count_means_remaining": true,
+ "plan": {
+  "note": "처음 캐릭터의 레이드를 템렙으로 정할 때 쓰는 표. order 순서로 들어갈 수 있는 것 중 위에서 gold_count개.",
+  "gold_count": 3,
+  "order": [
+   "sh_belgardin",
+   "sh_serka",
+   "ab_cathedral",
+   "kz_final",
+   "kz_act4",
+   "kz_act3",
+   "kz_act2",
+   "kz_act1",
+   "kz_prologue"
   ],
-  "difficulties": ["노말", "하드", "나이트메어", "싱글", "헬"],
-  "daily": [
-    {"id": "chaos", "name": "카오스 던전", "short": "카던", "labels": ["혼돈의 균열", "카오스 던전", "쿠르잔 전선"]},
-    {"id": "guardian", "name": "가디언 토벌", "short": "가토", "labels": ["가디언 토벌"]}
-  ],
-  "weekly": [
-    {"id": "paradise", "name": "낙원(천상)", "short": "낙원", "labels": ["낙원 (천상)", "낙원(천상)", "낙원"]},
-    {"id": "hourglass", "name": "할의 모래시계", "short": "모래시계", "labels": ["할의 모래시계"]},
-    {"id": "proof", "name": "낙원 증명", "short": "증명", "labels": []}
-  ],
-  "gold_label": ["엔드 컨텐츠 골드 획득", "엔드 콘텐츠 골드 획득"],
-  "count_means_remaining": true
+  "min_ilvl": {
+   "sh_belgardin": 1750,
+   "sh_serka": 1710,
+   "ab_cathedral": 1700,
+   "kz_final": 1710,
+   "kz_act4": 1700,
+   "kz_act3": 1680,
+   "kz_act2": 1670,
+   "kz_act1": 1660,
+   "kz_prologue": 1620
+  }
+ }
 }
