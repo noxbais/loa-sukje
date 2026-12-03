@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.7/MokoSukje.exe\", \"notes\": \"21:9 화면을 지원하고, 레이드 고르기(골드 레이드 3개 정하기)·받은 골드·골드 캐릭터 표시가 생겼어요. 콘텐츠 길잡이를 열어도 숙제가 맞춰지고, 카던·성당·세르카도 더 잘 알아봐요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"0572c2f53287d127ea98dbe51f913b96575123ad6f72ca30e4570a1bc66a07c2\", \"size\": 116649286, \"version\": \"0.1.7\"}",
- "sig": "G+vcCNMnMOhvMpuu1cGymcbfpsISNoyPU/Fw56a4EPpUNBfwKHYAzCWU9AUYqkBoVLCU4U009vMCbKkHGHeJAA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.8/MokoSukje.exe\", \"notes\": \"⚠️ 업데이트 버튼은 한 번만 눌러 주세요. 로스트아크를 켜면 저절로 켜지게 할 수 있고(창 아래 체크), 숙제 기록을 자동으로 백업해요. 서버 두 곳에서 하면 캐릭터가 지워지던 문제도 고쳤어요. 이상한 점은 디스코드 /이상해요 로 보내 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"8b4a57688e73ac731ed1520af54ac686d62f8c4a345aa7f0bacdaf732ca5587a\", \"size\": 116664886, \"version\": \"0.1.8\"}",
+ "sig": "EDCBSuURf7rDgY/KD06z1hAWN4jOu5lSGGmEen/GsSKgL44+I1y+YbjrzAh+HwJ5aKa9B4PdGvOLDqpDm4+hCA=="
 }

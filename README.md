@@ -10,4 +10,4 @@
 이 보관함에는 배포용 파일만 있어요.
 - `manifest.json` — 최신 버전 정보 (도장 찍힘)
 - `rules.json` — 레이드 목록·초기화 규칙
-- `access.json` — 막은 이용 코드 번호 (도장 찍힘, 이름 없음)
+- `access.json` — 0.1.7까지 쓰던 막은 코드 명단 (지금은 loa-sukje-access 보관함에 있어요)
