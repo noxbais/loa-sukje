@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.8/MokoSukje.exe\", \"notes\": \"⚠️ 업데이트 버튼은 한 번만 눌러 주세요. 로스트아크를 켜면 저절로 켜지게 할 수 있고(창 아래 체크), 숙제 기록을 자동으로 백업해요. 서버 두 곳에서 하면 캐릭터가 지워지던 문제도 고쳤어요. 이상한 점은 디스코드 /이상해요 로 보내 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"8b4a57688e73ac731ed1520af54ac686d62f8c4a345aa7f0bacdaf732ca5587a\", \"size\": 116664886, \"version\": \"0.1.8\"}",
- "sig": "EDCBSuURf7rDgY/KD06z1hAWN4jOu5lSGGmEen/GsSKgL44+I1y+YbjrzAh+HwJ5aKa9B4PdGvOLDqpDm4+hCA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.9/MokoSukje.exe\", \"notes\": \"⚠️ 업데이트 버튼은 한 번만 눌러 주세요. 잠금 화면에 PC 번호가 생겼어요(서버 밖 지인 코드용). 멤버는 바뀌는 것 없어요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"41d0eac92d33604b2c73a1090285446ad0e8e23129716b0178d7a28affa53d19\", \"size\": 116666864, \"version\": \"0.1.9\"}",
+ "sig": "/P/ZEgkf+5IXiL4NpD/itBYqncfK2q9e8yRlDPbEX+OAFnnPUPVYlSsHyQyKOaeXvREsAbE5gdjvK1T7XghcBw=="
 }
