@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.9/MokoSukje.exe\", \"notes\": \"⚠️ 업데이트 버튼은 한 번만 눌러 주세요. 잠금 화면에 PC 번호가 생겼어요(서버 밖 지인 코드용). 멤버는 바뀌는 것 없어요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"41d0eac92d33604b2c73a1090285446ad0e8e23129716b0178d7a28affa53d19\", \"size\": 116666864, \"version\": \"0.1.9\"}",
- "sig": "/P/ZEgkf+5IXiL4NpD/itBYqncfK2q9e8yRlDPbEX+OAFnnPUPVYlSsHyQyKOaeXvREsAbE5gdjvK1T7XghcBw=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.10/MokoSukje.exe\", \"notes\": \"새 테마 '숙제 공책'이 나왔어요! 숙제를 하면 도장이 찍히고 모코가 자라요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"edd5edbfdc8307b19be735b336285f7146ec98f1c98b7fca7a59fe323a528f8e\", \"size\": 121215178, \"version\": \"0.1.10\"}",
+ "sig": "yPFQu3FC9gJdQ/jzBcoqw+2s6ajrOs+taZLx1MY2ixhMSBvftX0PO53wAodUW8rUUzgaYHoPpiMHkxyc0Y5zAw=="
 }
