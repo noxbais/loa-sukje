@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.11/MokoSukje.exe\", \"notes\": \"다른 계정으로 접속하면 원래 기록이 지워지던 문제를 고쳤어요. 계정·서버 탭도 생겼어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"ccd84e45af41952168d89795358bd01942d3099879f7cf2eb9d83fa7c3b5e78c\", \"size\": 121231572, \"version\": \"0.1.11\"}",
- "sig": "tnT70/XlMGb3Lu1ZTnzmjk+I+/bLlyQl1idW7W+kxaEMmYuQ+CrOcWNoeJN59RRwPk2xtKq90pTKMNCsn3sOBQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.12/MokoSukje.exe\", \"notes\": \"앞 캐릭터에 숙제가 적힐 수 있던 문제를 고쳤어요. 캐릭터 추가도 생겼어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"61e802f3546f13ac939e461735c5094b96ed05e4eb37a822832af206d5bc83e8\", \"size\": 121238095, \"version\": \"0.1.12\"}",
+ "sig": "GW5Iy0UFDOB68Wrf4ovLlasoYBqClgR/96AMOUvs0cpVV2VhIoSN4J5Bj4TzT/VngAQJ0iv3jKlxcXYL0LTjBA=="
 }
