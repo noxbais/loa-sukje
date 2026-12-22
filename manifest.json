@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.14/MokoSukje.exe\", \"notes\": \"숙제장 때문에 게임이 끊기는 일을 줄였어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"30600e710a8c3d989f7d75b2439e00bc637594ab99be38d199ac36a6d6b13d87\", \"size\": 121460665, \"version\": \"0.1.14\"}",
- "sig": "uPFCHJeheDw/W9n9P4roRH24MWIB8/ukuPfmHFfiFAJTabiOLzVxDtKFfS2RVAd0Rc4fO7D+VCpv10+jr2F+BQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.15/MokoSukje.exe\", \"notes\": \"전리품 경매 계산기가 생겼어요. 모양은 아래쪽 '경매 상자'에서 고르거나 끌 수 있어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"cb81cd5885df7ca6246d47f26bafcf28fd3b3513bded60d9b0e86f75ecad0dbb\", \"size\": 122024401, \"version\": \"0.1.15\"}",
+ "sig": "9Wje/G1qdSDMAaerjv8NvEiHpNzDRuU1NeoSdjXYuij2KeomJEyjPh72gi47rkIj3XSQecsbrpx0jhVz2U1WAg=="
 }
