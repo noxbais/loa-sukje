@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.15/MokoSukje.exe\", \"notes\": \"전리품 경매 계산기가 생겼어요. 모양은 아래쪽 '경매 상자'에서 고르거나 끌 수 있어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"0c4ba86ca13ec8e4a2c354a3d738efa5423e3ac49edc2d555c06c2981c92138c\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 2, \"sha256\": \"cb81cd5885df7ca6246d47f26bafcf28fd3b3513bded60d9b0e86f75ecad0dbb\", \"size\": 122024401, \"version\": \"0.1.15\"}",
- "sig": "9Wje/G1qdSDMAaerjv8NvEiHpNzDRuU1NeoSdjXYuij2KeomJEyjPh72gi47rkIj3XSQecsbrpx0jhVz2U1WAg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.16/MokoSukje.exe\", \"notes\": \"로스트아크 2부에 맞췄어요. 아크 부스터 던전이 세르카로 적히던 것도 고쳤어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"d70fc4655935bc922a9bde965ed6c3da2c6c8970981d67d443180262d0e97f2b\", \"size\": 121485195, \"version\": \"0.1.16\"}",
+ "sig": "5CRrFnTOSEnMdyrjBhj7Yp5NLGI2RbxkR7BKchHj56Eb7hkP2jR0I9qqFqr58ceh2EdKZdbDacrkNtLCSjb5BA=="
 }

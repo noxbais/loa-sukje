@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-12-02",
+ "version": 3,
+ "updated": "2026-12-23",
  "note": "레이드·숙제 목록. 패치 때 이 파일만 고쳐서 올리면 프로그램이 저절로 받아 간다.",
  "reset": {
   "daily_hour": 6,
@@ -116,7 +116,7 @@
    "name": "지평의 성당",
    "short": "성당",
    "group": "어비스 던전",
-   "gates": null,
+   "gates": 2,
    "aliases": [
     "지평의 성당",
     "구원의 종탑",
@@ -150,7 +150,7 @@
    "name": "베히모스",
    "short": "베히모스",
    "group": "에픽 레이드",
-   "gates": 2,
+   "gates": 1,
    "aliases": [
     "폭풍의 지휘관, 베히모스",
     "베히모스"
@@ -236,6 +236,7 @@
   "노말",
   "하드",
   "나이트메어",
+  "마스터",
   "싱글",
   "헬",
   "1단계",
@@ -244,29 +245,41 @@
  ],
  "daily": [
   {
-   "id": "chaos",
-   "name": "카오스 던전",
-   "short": "카던",
+   "id": "quest",
+   "name": "모험가 의뢰",
+   "short": "의뢰",
+   "max": 5,
+   "min_ilvl": 1700,
    "labels": [
-    "혼돈의 균열",
-    "카오스 던전",
-    "쿠르잔 전선"
+    "일일 모험가 의뢰"
    ]
   },
   {
-   "id": "guardian",
-   "name": "가디언 토벌",
-   "short": "가토",
+   "id": "azena",
+   "name": "아제나의 축복 의뢰",
+   "short": "아제나",
+   "max": 1,
+   "min_ilvl": 1700,
    "labels": [
-    "가디언 토벌"
+    "아제나의 축복 의뢰"
    ]
   }
  ],
  "weekly": [
   {
+   "id": "frontier",
+   "name": "가디언 프론티어",
+   "short": "프론티어",
+   "check": true,
+   "labels": [
+    "가디언 프론티어"
+   ]
+  },
+  {
    "id": "paradise",
    "name": "낙원(천상)",
    "short": "낙원",
+   "min_ilvl": 1700,
    "labels": [
     "낙원 (천상)",
     "낙원(천상)",
@@ -274,12 +287,21 @@
    ]
   },
   {
-   "id": "hourglass",
-   "name": "할의 모래시계",
-   "short": "모래시계",
-   "labels": [
-    "할의 모래시계"
-   ]
+   "id": "compass",
+   "name": "황금 나침반",
+   "short": "나침반",
+   "check": true,
+   "min_ilvl": 1700,
+   "from": "2026-12-23",
+   "labels": []
+  },
+  {
+   "id": "guild",
+   "name": "길드 보상",
+   "short": "길드",
+   "check": true,
+   "labels": [],
+   "opt": true
   },
   {
    "id": "proof",
@@ -288,35 +310,87 @@
    "labels": []
   }
  ],
+ "reward_steps": [
+  0,
+  1100,
+  2200,
+  4750,
+  6100,
+  7500,
+  9600,
+  12700,
+  16100
+ ],
  "gold_label": [
   "엔드 컨텐츠 골드 획득",
   "엔드 콘텐츠 골드 획득"
  ],
  "count_means_remaining": true,
  "plan": {
-  "note": "처음 캐릭터의 레이드를 템렙으로 정할 때 쓰는 표. order 순서로 들어갈 수 있는 것 중 위에서 gold_count개.",
-  "gold_count": 3,
+  "note": "처음 캐릭터의 레이드를 템렙으로 정할 때 쓰는 표. order 순서로 들어갈 수 있는 것 전부. 그중 gold_count개까지 골드.",
+  "gold_count": 2,
   "order": [
    "sh_belgardin",
    "sh_serka",
-   "ab_cathedral",
-   "kz_final",
-   "kz_act4",
-   "kz_act3",
-   "kz_act2",
-   "kz_act1",
-   "kz_prologue"
+   "ab_cathedral"
   ],
   "min_ilvl": {
-   "sh_belgardin": 1750,
-   "sh_serka": 1710,
-   "ab_cathedral": 1700,
-   "kz_final": 1710,
-   "kz_act4": 1700,
-   "kz_act3": 1680,
-   "kz_act2": 1670,
-   "kz_act1": 1660,
-   "kz_prologue": 1620
+   "sh_belgardin": 1715,
+   "sh_serka": 1700,
+   "ab_cathedral": 1700
   }
- }
+ },
+ "shared": [
+  {
+   "id": "boss",
+   "name": "월드 보스",
+   "scope": "account",
+   "cycle": "week",
+   "days": "화·금·일",
+   "min_ilvl": 1700
+  },
+  {
+   "id": "arke",
+   "name": "아르케 의뢰",
+   "scope": "server",
+   "cycle": "day",
+   "min_ilvl": 1700,
+   "labels": [
+    "아르케의 축복 의뢰"
+   ]
+  },
+  {
+   "id": "island",
+   "name": "모험 섬",
+   "scope": "account",
+   "cycle": "day",
+   "opt": true
+  },
+  {
+   "id": "exped",
+   "name": "동료 원정대 파견",
+   "scope": "server",
+   "cycle": "day",
+   "stack": 3,
+   "opt": true
+  },
+  {
+   "id": "hunt",
+   "name": "토벌 보상 받기",
+   "scope": "server",
+   "cycle": "day",
+   "opt": true
+  },
+  {
+   "id": "compass_r",
+   "name": "원정대 나침반",
+   "scope": "server",
+   "cycle": "week",
+   "from": "2026-12-23",
+   "min_ilvl": 1700
+  }
+ ],
+ "end_label": [
+  "엔드 콘텐츠"
+ ]
 }
