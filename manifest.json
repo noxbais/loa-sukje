@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.16/MokoSukje.exe\", \"notes\": \"로스트아크 2부에 맞췄어요. 아크 부스터 던전이 세르카로 적히던 것도 고쳤어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"d70fc4655935bc922a9bde965ed6c3da2c6c8970981d67d443180262d0e97f2b\", \"size\": 121485195, \"version\": \"0.1.16\"}",
- "sig": "5CRrFnTOSEnMdyrjBhj7Yp5NLGI2RbxkR7BKchHj56Eb7hkP2jR0I9qqFqr58ceh2EdKZdbDacrkNtLCSjb5BA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.17/MokoSukje.exe\", \"notes\": \"모험가 의뢰와 아제나·아르케 의뢰가 끝나면 저절로 적혀요. 프론티어는 남은 횟수로 보여요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"24666c2fc66f6e31b280b010e40051d4536f4dc69ff5b05b9b3eda240c74cf78\", \"size\": 121499261, \"version\": \"0.1.17\"}",
+ "sig": "CS1WfSz/wyrHZT86GhgontfkG9ISxzmc1cx50aKNpQDwCJxSBcpobDAoQorIY3vBljWexqrlh+EZP6hjOlRgBg=="
 }
