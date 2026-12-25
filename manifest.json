@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.17/MokoSukje.exe\", \"notes\": \"모험가 의뢰와 아제나·아르케 의뢰가 끝나면 저절로 적혀요. 프론티어는 남은 횟수로 보여요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"24666c2fc66f6e31b280b010e40051d4536f4dc69ff5b05b9b3eda240c74cf78\", \"size\": 121499261, \"version\": \"0.1.17\"}",
- "sig": "CS1WfSz/wyrHZT86GhgontfkG9ISxzmc1cx50aKNpQDwCJxSBcpobDAoQorIY3vBljWexqrlh+EZP6hjOlRgBg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.18/MokoSukje.exe\", \"notes\": \"월드 보스가 저절로 체크되고 표에 전투력이 보여요. 프론티어는 한 마리만 잡아도 완료예요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"a0f006cd35662b18110cacd84179d2b8863ccfbbcf9c82ffec599b495f3b55fb\", \"size\": 121502358, \"version\": \"0.1.18\"}",
+ "sig": "xwzuznVWUuV4xoiv+Sa84QB6wKAzLKzc+AZMUUYHAmNIuzk9JLpWPQTgYEU/MG0Oqq8L0V+jUGVJdcaGr1U4Dw=="
 }
