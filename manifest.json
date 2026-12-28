@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.20/MokoSukje.exe\", \"notes\": \"설정 창이 생겼어요. 테마·숙제 칸·업데이트 내역이 여기 다 있어요. 골드 표시는 골드 캐릭터에만 보여요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"83a3297f3d14f1c8ea6566e007c5e2beade502ab4319354923b6961213345dcb\", \"size\": 121510913, \"version\": \"0.1.20\"}",
- "sig": "mFXtnI9w1EIXitdw6DYlIPrZJm/LmT9daWivjfEmN8sO6DXar0MmMo5V848caOvdMHw/NokD4GE2ySyPtMrODA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.21/MokoSukje.exe\", \"notes\": \"처음 켠 분을 위한 안내가 생겼어요. 레이드 골드가 두 줄로 나오면 아랫줄만 적던 것을 고쳤어요. 낙원 증명을 몇 단계까지 했는지 나와요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"f05a00604ad2a4bc578decb41a20d95f219e4732cbc66857dc7631c7a27c1e73\", \"size\": 121528384, \"version\": \"0.1.21\"}",
+ "sig": "ctXiIKSOSN7rjRT9xs2CWMZqQrU8w/axKQK1sGhN7oW4zpttRP3wPZyL3TyTIMzN47isVDRRsMUOJi06CW15Dg=="
 }
