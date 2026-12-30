@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.22/MokoSukje.exe\", \"notes\": \"바로 접속 창의 전투력이 아이템 레벨로 적히던 것을 고쳤어요. 전투력으로 갈 수 있는 레이드 난이도를 보여 줘요. 길드 보상이 저절로 체크돼요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"ecab88431459429a7e0e60e8d61a66ff7b016e8fde18f7bde1592b83e35a4c9a\", \"size\": 121540980, \"version\": \"0.1.22\"}",
- "sig": "8eOR/0WeuvvwOY0gqPHMf78fMX0NdTi67mparAuQgOfjjErdHPeRZzDmgQ+IOl+uOavSAwYy1oZUe4QwMspBDA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.23/MokoSukje.exe\", \"notes\": \"'다른 캐릭터 바로 접속'으로 바꾸면 ESC를 안 눌러도 알아봐요. 바꾼 직후에 연 나침반 창이 안 적히던 것을 고쳤어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"3571be354d78715ac232f6418aa930177eeac8e096aeb3125238283a2c1cb4f3\", \"size\": 121542834, \"version\": \"0.1.23\"}",
+ "sig": "TBT9yuNR3eCh8ESr6KNcMZRTOtLLASJn8Ym2+ttbsgQmjlQvl50luF+y5jM3P+HXP5SMlmXYWDBrqHcN8ZykAg=="
 }
