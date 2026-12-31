@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.23/MokoSukje.exe\", \"notes\": \"'다른 캐릭터 바로 접속'으로 바꾸면 ESC를 안 눌러도 알아봐요. 바꾼 직후에 연 나침반 창이 안 적히던 것을 고쳤어요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"3571be354d78715ac232f6418aa930177eeac8e096aeb3125238283a2c1cb4f3\", \"size\": 121542834, \"version\": \"0.1.23\"}",
- "sig": "TBT9yuNR3eCh8ESr6KNcMZRTOtLLASJn8Ym2+ttbsgQmjlQvl50luF+y5jM3P+HXP5SMlmXYWDBrqHcN8ZykAg=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.24/MokoSukje.exe\", \"notes\": \"황금 나침반을 캐릭터마다 저절로 체크해요. 길드에 안 든 캐릭터는 길드 보상 칸을 숨겨요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"a92dd333749e506632593386d4b92e714442941cb7924ba29cb5c64ed561aa55\", \"size\": 121556912, \"version\": \"0.1.24\"}",
+ "sig": "owOCXB9SeFmCY+nliYbv9ojvrjSN17eLRzUKhCQvtWYodaKH3FIhqLyYwU9a6Vil0ltQCtQ3XhsmOrI9WV41AQ=="
 }
