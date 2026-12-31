@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.24/MokoSukje.exe\", \"notes\": \"황금 나침반을 캐릭터마다 저절로 체크해요. 길드에 안 든 캐릭터는 길드 보상 칸을 숨겨요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"a92dd333749e506632593386d4b92e714442941cb7924ba29cb5c64ed561aa55\", \"size\": 121556912, \"version\": \"0.1.24\"}",
- "sig": "owOCXB9SeFmCY+nliYbv9ojvrjSN17eLRzUKhCQvtWYodaKH3FIhqLyYwU9a6Vil0ltQCtQ3XhsmOrI9WV41AQ=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.25/MokoSukje.exe\", \"notes\": \"황금 나침반을 캐릭터마다 저절로 체크해요. 길드에 안 든 캐릭터는 길드 보상 칸을 숨겨요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"364e7fbf4aecaa48326d3420e3ddc2d6fa6bea10c0d583c39cd66318295f8fa9\", \"size\": 121555391, \"version\": \"0.1.25\"}",
+ "sig": "7pFXoQ0ZnD80Hx22nW9ZF0mjJELHsMi/TtR5Zgn/1O88QYz2oj7VFdukTC8lt/2VNgyMz01k3V/CsjmB161PCA=="
 }
