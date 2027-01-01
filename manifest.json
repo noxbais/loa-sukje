@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.26/MokoSukje.exe\", \"notes\": \"가디언 프론티어를 깨면 바로 체크하고 가장 높은 단계를 보여 줘요. 쌓인 휴식 보너스도 나와요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"46398a2d33bccf6fb019a65632509d333abcfa31766250686ae374bfbdc9385c\", \"size\": 121575123, \"version\": \"0.1.26\"}",
- "sig": "kC2c7REGueJJuFjog2A3AmQ9ONDn3pQ+S2DtGD0t4G7/6dNZKT62acxTVm1A7QN2EU9pIb/+DyUBKuKp64KgDw=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.27/MokoSukje.exe\", \"notes\": \"21:9 화면에서도 월드맵과 캐릭터 바꾸기를 알아봐요. 프론티어 결과 창을 빨리 닫아도 체크해요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"d00bb76a42cf85279e2441ab62ca6dce8d6532fcab169de33c831dfc065fc3eb\", \"size\": 121583386, \"version\": \"0.1.27\"}",
+ "sig": "cfeepeibTBk+HB+tXI0adN5UU2A1YNIoPzqVH8X0OfRVCzMpb+MGSZYFtFvN0WCgRxVZ7zYvladT1q53qseGAw=="
 }
