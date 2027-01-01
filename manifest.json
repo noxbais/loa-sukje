@@ -1,4 +1,4 @@
 {
- "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.25/MokoSukje.exe\", \"notes\": \"황금 나침반을 캐릭터마다 저절로 체크해요. 길드에 안 든 캐릭터는 길드 보상 칸을 숨겨요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"364e7fbf4aecaa48326d3420e3ddc2d6fa6bea10c0d583c39cd66318295f8fa9\", \"size\": 121555391, \"version\": \"0.1.25\"}",
- "sig": "7pFXoQ0ZnD80Hx22nW9ZF0mjJELHsMi/TtR5Zgn/1O88QYz2oj7VFdukTC8lt/2VNgyMz01k3V/CsjmB161PCA=="
+ "payload": "{\"exe_url\": \"https://github.com/noxbais/loa-sukje/releases/download/v0.1.26/MokoSukje.exe\", \"notes\": \"가디언 프론티어를 깨면 바로 체크하고 가장 높은 단계를 보여 줘요. 쌓인 휴식 보너스도 나와요. ⚠️ 업데이트 버튼은 한 번만 눌러 주세요.\", \"rules_sha256\": \"2b7b144681f6ff39f961baead756fad64c15691bbb0aa060013e7e8bf7fc9f02\", \"rules_url\": \"https://raw.githubusercontent.com/noxbais/loa-sukje/main/rules.json\", \"rules_version\": 3, \"sha256\": \"46398a2d33bccf6fb019a65632509d333abcfa31766250686ae374bfbdc9385c\", \"size\": 121575123, \"version\": \"0.1.26\"}",
+ "sig": "kC2c7REGueJJuFjog2A3AmQ9ONDn3pQ+S2DtGD0t4G7/6dNZKT62acxTVm1A7QN2EU9pIb/+DyUBKuKp64KgDw=="
 }
